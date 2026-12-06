@@ -36,7 +36,7 @@ class Car {
 }
 
 class ElectricCar {
-  - batterLevel : int
+  - batteryLevel : int
   + ElectricCar(make : String)
   + maxSpeed() : int
   + charge() : void
